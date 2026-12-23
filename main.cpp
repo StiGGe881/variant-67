@@ -1,4 +1,5 @@
 #include <iostream>
+#include <windows.h>
 using namespace std;
 
 bool estDannye() {
@@ -15,6 +16,8 @@ bool estDannye() {
 }
 
 int main() {
+    SetConsoleCP(1251);
+    SetConsoleOutputCP(1251);
     double vyruchka;
     double zapas, proizvodstvo, sklad;
     double period = 360;
